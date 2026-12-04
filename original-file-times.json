@@ -1,0 +1,2130 @@
+{
+  "description": "Original filesystem modification times recorded before public archival; these are not Git commit dates.",
+  "timezone": "UTC",
+  "files": [
+    {
+      "path": "Assets/_Recovery.meta",
+      "modified": "2026-03-28T12:52:10.000Z"
+    },
+    {
+      "path": "Assets/_Recovery/0 (1).unity",
+      "modified": "2026-03-28T14:26:52.000Z"
+    },
+    {
+      "path": "Assets/_Recovery/0 (1).unity.meta",
+      "modified": "2026-03-28T14:26:52.000Z"
+    },
+    {
+      "path": "Assets/_Recovery/0.unity",
+      "modified": "2026-03-28T12:52:13.000Z"
+    },
+    {
+      "path": "Assets/_Recovery/0.unity.meta",
+      "modified": "2026-03-28T12:52:12.000Z"
+    },
+    {
+      "path": "Assets/0.jpg",
+      "modified": "2026-02-25T03:39:30.000Z"
+    },
+    {
+      "path": "Assets/0.jpg.meta",
+      "modified": "2026-02-25T03:39:32.000Z"
+    },
+    {
+      "path": "Assets/1.jpg",
+      "modified": "2026-02-25T03:39:30.000Z"
+    },
+    {
+      "path": "Assets/1.jpg.meta",
+      "modified": "2026-02-25T03:39:30.000Z"
+    },
+    {
+      "path": "Assets/1.png",
+      "modified": "2026-03-29T01:34:41.000Z"
+    },
+    {
+      "path": "Assets/1.png.meta",
+      "modified": "2026-03-29T01:53:49.000Z"
+    },
+    {
+      "path": "Assets/2.jpg",
+      "modified": "2026-02-25T03:39:30.000Z"
+    },
+    {
+      "path": "Assets/2.jpg.meta",
+      "modified": "2026-02-25T03:39:31.000Z"
+    },
+    {
+      "path": "Assets/2.png",
+      "modified": "2026-03-29T01:34:28.000Z"
+    },
+    {
+      "path": "Assets/2.png.meta",
+      "modified": "2026-03-29T01:55:14.000Z"
+    },
+    {
+      "path": "Assets/3.jpg",
+      "modified": "2026-02-25T03:39:30.000Z"
+    },
+    {
+      "path": "Assets/3.jpg.meta",
+      "modified": "2026-02-25T03:39:32.000Z"
+    },
+    {
+      "path": "Assets/3d古纸书法模型_basecolor.JPEG",
+      "modified": "2026-02-25T06:36:02.000Z"
+    },
+    {
+      "path": "Assets/3d古纸书法模型_basecolor.JPEG.meta",
+      "modified": "2026-02-26T05:35:31.000Z"
+    },
+    {
+      "path": "Assets/AaMaShangXingKai-2 SDF.asset",
+      "modified": "2026-04-04T06:06:02.000Z"
+    },
+    {
+      "path": "Assets/AaMaShangXingKai-2 SDF.asset.meta",
+      "modified": "2026-02-25T01:44:04.000Z"
+    },
+    {
+      "path": "Assets/AaMaShangXingKai-2.ttf",
+      "modified": "2022-06-29T15:45:36.000Z"
+    },
+    {
+      "path": "Assets/AaMaShangXingKai-2.ttf.meta",
+      "modified": "2026-02-25T01:43:34.000Z"
+    },
+    {
+      "path": "Assets/Adaptive Performance.meta",
+      "modified": "2026-03-30T06:03:46.000Z"
+    },
+    {
+      "path": "Assets/Adaptive Performance/AdaptivePerformanceGeneralSettings.asset",
+      "modified": "2026-03-30T06:04:37.000Z"
+    },
+    {
+      "path": "Assets/Adaptive Performance/AdaptivePerformanceGeneralSettings.asset.meta",
+      "modified": "2026-03-30T06:03:46.000Z"
+    },
+    {
+      "path": "Assets/Adaptive Performance/Settings.meta",
+      "modified": "2026-03-30T06:03:48.000Z"
+    },
+    {
+      "path": "Assets/Adaptive Performance/Settings/Basic Provider Settings.asset",
+      "modified": "2026-03-30T06:03:48.000Z"
+    },
+    {
+      "path": "Assets/Adaptive Performance/Settings/Basic Provider Settings.asset.meta",
+      "modified": "2026-03-30T06:03:48.000Z"
+    },
+    {
+      "path": "Assets/Adaptive Performance/Settings/Simulator Provider Settings.asset",
+      "modified": "2026-03-30T06:03:48.000Z"
+    },
+    {
+      "path": "Assets/Adaptive Performance/Settings/Simulator Provider Settings.asset.meta",
+      "modified": "2026-03-30T06:03:48.000Z"
+    },
+    {
+      "path": "Assets/agedparchmentscroll3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T07:07:02.000Z"
+    },
+    {
+      "path": "Assets/agedparchmentscroll3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-26T05:26:52.000Z"
+    },
+    {
+      "path": "Assets/ancientbronzeteagrinder3d_basecolor.JPEG",
+      "modified": "2026-02-25T06:35:42.000Z"
+    },
+    {
+      "path": "Assets/ancientbronzeteagrinder3d_basecolor.JPEG.meta",
+      "modified": "2026-02-26T03:57:46.000Z"
+    },
+    {
+      "path": "Assets/ancientchinesegate3dmodel_basecolor 1.JPEG",
+      "modified": "2026-02-25T07:10:52.000Z"
+    },
+    {
+      "path": "Assets/ancientchinesegate3dmodel_basecolor 1.JPEG.meta",
+      "modified": "2026-02-26T05:32:28.000Z"
+    },
+    {
+      "path": "Assets/ancientchinesegate3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T07:10:52.000Z"
+    },
+    {
+      "path": "Assets/ancientchinesegate3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-26T02:52:50.000Z"
+    },
+    {
+      "path": "Assets/ancientchinesehairornament3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T06:35:14.000Z"
+    },
+    {
+      "path": "Assets/ancientchinesehairornament3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-26T03:59:01.000Z"
+    },
+    {
+      "path": "Assets/ancientchinesenoblewoman3dmodel_basecolor 1.JPEG",
+      "modified": "2026-02-25T05:20:34.000Z"
+    },
+    {
+      "path": "Assets/ancientchinesenoblewoman3dmodel_basecolor 1.JPEG.meta",
+      "modified": "2026-02-26T01:31:13.000Z"
+    },
+    {
+      "path": "Assets/ancientchinesenoblewoman3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T05:20:34.000Z"
+    },
+    {
+      "path": "Assets/ancientchinesenoblewoman3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-25T05:56:59.000Z"
+    },
+    {
+      "path": "Assets/ancientclothbundle3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T06:34:24.000Z"
+    },
+    {
+      "path": "Assets/ancientclothbundle3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-26T02:53:58.000Z"
+    },
+    {
+      "path": "Assets/ancientgardenwall3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T06:06:32.000Z"
+    },
+    {
+      "path": "Assets/ancientgardenwall3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-25T07:45:01.000Z"
+    },
+    {
+      "path": "Assets/ancientwoodendesk3dmodel_basecolor.JPEG",
+      "modified": "2026-02-26T03:07:12.000Z"
+    },
+    {
+      "path": "Assets/ancientwoodendesk3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-26T03:17:19.000Z"
+    },
+    {
+      "path": "Assets/AudioManager.cs",
+      "modified": "2026-04-04T02:08:20.000Z"
+    },
+    {
+      "path": "Assets/AudioManager.cs.meta",
+      "modified": "2026-02-27T15:58:01.000Z"
+    },
+    {
+      "path": "Assets/Background.mp3",
+      "modified": "2026-02-27T15:28:58.000Z"
+    },
+    {
+      "path": "Assets/Background.mp3.meta",
+      "modified": "2026-02-27T16:07:30.000Z"
+    },
+    {
+      "path": "Assets/bamboomat3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T06:28:32.000Z"
+    },
+    {
+      "path": "Assets/bamboomat3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-25T09:25:11.000Z"
+    },
+    {
+      "path": "Assets/bonsaitree3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T09:17:12.000Z"
+    },
+    {
+      "path": "Assets/bonsaitree3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-25T23:42:31.000Z"
+    },
+    {
+      "path": "Assets/boy_basecolor.JPEG",
+      "modified": "2026-02-25T05:09:00.000Z"
+    },
+    {
+      "path": "Assets/boy_basecolor.JPEG.meta",
+      "modified": "2026-02-26T06:12:02.000Z"
+    },
+    {
+      "path": "Assets/calligraphybrush3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T06:15:36.000Z"
+    },
+    {
+      "path": "Assets/calligraphybrush3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-25T09:21:02.000Z"
+    },
+    {
+      "path": "Assets/Chinese Garden.fbx",
+      "modified": "2026-02-25T03:37:39.000Z"
+    },
+    {
+      "path": "Assets/Chinese Garden.fbx.meta",
+      "modified": "2026-02-25T07:16:13.000Z"
+    },
+    {
+      "path": "Assets/DebateManager.cs",
+      "modified": "2026-03-29T09:35:00.000Z"
+    },
+    {
+      "path": "Assets/DebateManager.cs.meta",
+      "modified": "2026-03-29T02:37:28.000Z"
+    },
+    {
+      "path": "Assets/DebateTrigger.cs",
+      "modified": "2026-04-04T02:08:20.000Z"
+    },
+    {
+      "path": "Assets/DebateTrigger.cs.meta",
+      "modified": "2026-03-29T02:53:04.000Z"
+    },
+    {
+      "path": "Assets/decorativestrawmat3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T06:34:48.000Z"
+    },
+    {
+      "path": "Assets/decorativestrawmat3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-26T02:36:15.000Z"
+    },
+    {
+      "path": "Assets/DefaultVolumeProfile.asset",
+      "modified": "2026-02-25T00:14:35.000Z"
+    },
+    {
+      "path": "Assets/DefaultVolumeProfile.asset.meta",
+      "modified": "2026-02-25T00:14:35.000Z"
+    },
+    {
+      "path": "Assets/doublehappinesssymbol3dmodel_basecolor.JPEG",
+      "modified": "2026-02-26T08:53:34.000Z"
+    },
+    {
+      "path": "Assets/doublehappinesssymbol3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-03-06T22:51:15.000Z"
+    },
+    {
+      "path": "Assets/evidanceback.png",
+      "modified": "2026-02-25T07:03:55.000Z"
+    },
+    {
+      "path": "Assets/evidanceback.png.meta",
+      "modified": "2026-02-26T09:09:15.000Z"
+    },
+    {
+      "path": "Assets/GameManager.cs",
+      "modified": "2026-04-04T05:30:38.000Z"
+    },
+    {
+      "path": "Assets/GameManager.cs.meta",
+      "modified": "2026-02-25T10:27:42.000Z"
+    },
+    {
+      "path": "Assets/HongLeiXingShuJianTi-2 SDF.asset",
+      "modified": "2026-03-29T07:29:24.000Z"
+    },
+    {
+      "path": "Assets/HongLeiXingShuJianTi-2 SDF.asset.meta",
+      "modified": "2026-03-29T07:29:24.000Z"
+    },
+    {
+      "path": "Assets/HongLeiXingShuJianTi-2.otf",
+      "modified": "2022-08-25T11:21:00.000Z"
+    },
+    {
+      "path": "Assets/HongLeiXingShuJianTi-2.otf.meta",
+      "modified": "2026-03-29T07:27:43.000Z"
+    },
+    {
+      "path": "Assets/Image_0.jpg",
+      "modified": "2026-03-06T23:29:59.000Z"
+    },
+    {
+      "path": "Assets/Image_0.jpg.meta",
+      "modified": "2026-03-06T23:29:59.000Z"
+    },
+    {
+      "path": "Assets/InputSystem_Actions.inputactions",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "Assets/InputSystem_Actions.inputactions.meta",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "Assets/InteractableItem.cs",
+      "modified": "2026-04-04T02:08:20.000Z"
+    },
+    {
+      "path": "Assets/InteractableItem.cs.meta",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "Assets/IntroSequenceManager.cs",
+      "modified": "2026-03-28T14:56:37.000Z"
+    },
+    {
+      "path": "Assets/IntroSequenceManager.cs.meta",
+      "modified": "2026-02-28T00:47:00.000Z"
+    },
+    {
+      "path": "Assets/IPlayerInteractTarget.cs",
+      "modified": "2026-04-04T02:08:20.000Z"
+    },
+    {
+      "path": "Assets/IPlayerInteractTarget.cs.meta",
+      "modified": "2026-04-04T04:28:20.000Z"
+    },
+    {
+      "path": "Assets/LightFlicker.cs",
+      "modified": "2026-03-28T11:55:35.000Z"
+    },
+    {
+      "path": "Assets/LightFlicker.cs.meta",
+      "modified": "2026-03-28T11:55:01.000Z"
+    },
+    {
+      "path": "Assets/logo.png",
+      "modified": "2026-02-28T01:32:37.000Z"
+    },
+    {
+      "path": "Assets/logo.png.meta",
+      "modified": "2026-02-28T01:33:02.000Z"
+    },
+    {
+      "path": "Assets/Loop0.mp3",
+      "modified": "2026-02-27T14:38:18.000Z"
+    },
+    {
+      "path": "Assets/Loop0.mp3.meta",
+      "modified": "2026-02-27T16:14:52.000Z"
+    },
+    {
+      "path": "Assets/Loop1-1.mp3",
+      "modified": "2026-02-27T14:40:06.000Z"
+    },
+    {
+      "path": "Assets/Loop1-1.mp3.meta",
+      "modified": "2026-02-27T16:24:41.000Z"
+    },
+    {
+      "path": "Assets/Loop1-2.mp3",
+      "modified": "2026-02-27T14:50:39.000Z"
+    },
+    {
+      "path": "Assets/Loop1-2.mp3.meta",
+      "modified": "2026-02-27T16:25:47.000Z"
+    },
+    {
+      "path": "Assets/Loop2-1.mp3",
+      "modified": "2026-02-27T14:41:58.000Z"
+    },
+    {
+      "path": "Assets/Loop2-1.mp3.meta",
+      "modified": "2026-02-27T16:25:47.000Z"
+    },
+    {
+      "path": "Assets/Loop2-2.mp3",
+      "modified": "2026-02-27T14:54:20.000Z"
+    },
+    {
+      "path": "Assets/Loop2-2.mp3.meta",
+      "modified": "2026-02-27T16:25:47.000Z"
+    },
+    {
+      "path": "Assets/Loop3-1.mp3",
+      "modified": "2026-02-27T14:44:25.000Z"
+    },
+    {
+      "path": "Assets/Loop3-1.mp3.meta",
+      "modified": "2026-02-27T16:25:47.000Z"
+    },
+    {
+      "path": "Assets/Loop3-2.wav",
+      "modified": "2026-02-27T15:38:11.000Z"
+    },
+    {
+      "path": "Assets/Loop3-2.wav.meta",
+      "modified": "2026-02-27T16:25:47.000Z"
+    },
+    {
+      "path": "Assets/Loop4-1.mp3",
+      "modified": "2026-02-27T14:46:36.000Z"
+    },
+    {
+      "path": "Assets/Loop4-1.mp3.meta",
+      "modified": "2026-02-27T16:25:47.000Z"
+    },
+    {
+      "path": "Assets/Loop4-2.mp3",
+      "modified": "2026-02-27T14:56:35.000Z"
+    },
+    {
+      "path": "Assets/Loop4-2.mp3.meta",
+      "modified": "2026-02-27T16:25:47.000Z"
+    },
+    {
+      "path": "Assets/Loop5-1.mp3",
+      "modified": "2026-02-27T14:47:17.000Z"
+    },
+    {
+      "path": "Assets/Loop5-1.mp3.meta",
+      "modified": "2026-02-27T16:25:47.000Z"
+    },
+    {
+      "path": "Assets/Loop5-2.mp3",
+      "modified": "2026-02-27T14:57:35.000Z"
+    },
+    {
+      "path": "Assets/Loop5-2.mp3.meta",
+      "modified": "2026-02-27T16:25:47.000Z"
+    },
+    {
+      "path": "Assets/LoopPortal.cs",
+      "modified": "2026-03-29T09:18:18.000Z"
+    },
+    {
+      "path": "Assets/LoopPortal.cs.meta",
+      "modified": "2026-02-25T10:26:41.000Z"
+    },
+    {
+      "path": "Assets/Meshy_AI_A_simplified_flat_br_0306232724_texture.fbx",
+      "modified": "2026-03-06T23:27:27.000Z"
+    },
+    {
+      "path": "Assets/Meshy_AI_A_simplified_flat_br_0306232724_texture.fbx.meta",
+      "modified": "2026-03-06T23:29:59.000Z"
+    },
+    {
+      "path": "Assets/Meshy_AI_A_simplified_flat_br_0306232724_texture.png",
+      "modified": "2026-03-06T23:27:24.000Z"
+    },
+    {
+      "path": "Assets/Meshy_AI_A_simplified_flat_br_0306232724_texture.png.meta",
+      "modified": "2026-03-06T23:27:59.000Z"
+    },
+    {
+      "path": "Assets/OutroSequenceManager.cs",
+      "modified": "2026-04-04T04:32:31.000Z"
+    },
+    {
+      "path": "Assets/OutroSequenceManager.cs.meta",
+      "modified": "2026-02-28T01:14:11.000Z"
+    },
+    {
+      "path": "Assets/PaperOpen.wav",
+      "modified": "2026-02-27T15:36:14.000Z"
+    },
+    {
+      "path": "Assets/PaperOpen.wav.meta",
+      "modified": "2026-02-27T16:14:04.000Z"
+    },
+    {
+      "path": "Assets/PlayerInteract.cs",
+      "modified": "2026-04-04T02:08:20.000Z"
+    },
+    {
+      "path": "Assets/PlayerInteract.cs.meta",
+      "modified": "2026-02-25T01:09:07.000Z"
+    },
+    {
+      "path": "Assets/PostUIPlaybackManager.cs",
+      "modified": "2026-04-04T02:08:20.000Z"
+    },
+    {
+      "path": "Assets/PostUIPlaybackManager.cs.meta",
+      "modified": "2026-02-27T16:01:08.000Z"
+    },
+    {
+      "path": "Assets/Resources.meta",
+      "modified": "2026-03-30T05:45:48.000Z"
+    },
+    {
+      "path": "Assets/ResponsiveUILayout.cs",
+      "modified": "2026-04-04T02:10:53.000Z"
+    },
+    {
+      "path": "Assets/ResponsiveUILayout.cs.meta",
+      "modified": "2026-04-04T04:28:20.000Z"
+    },
+    {
+      "path": "Assets/ricepaperball3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T06:28:48.000Z"
+    },
+    {
+      "path": "Assets/ricepaperball3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-25T14:22:34.000Z"
+    },
+    {
+      "path": "Assets/rusticwoodenladder3dmodel_basecolor 1.JPEG",
+      "modified": "2026-02-25T06:29:00.000Z"
+    },
+    {
+      "path": "Assets/rusticwoodenladder3dmodel_basecolor 1.JPEG.meta",
+      "modified": "2026-02-26T01:30:19.000Z"
+    },
+    {
+      "path": "Assets/rusticwoodenladder3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T06:29:00.000Z"
+    },
+    {
+      "path": "Assets/rusticwoodenladder3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-25T09:23:10.000Z"
+    },
+    {
+      "path": "Assets/Scenes.meta",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "Assets/Scenes/SampleScene.unity",
+      "modified": "2026-04-04T02:10:06.000Z"
+    },
+    {
+      "path": "Assets/Scenes/SampleScene.unity.meta",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "Assets/Settings.meta",
+      "modified": "2026-03-07T03:58:41.000Z"
+    },
+    {
+      "path": "Assets/Settings/AdaptivePerformance.meta",
+      "modified": "2026-12-04T05:58:34.147Z"
+    },
+    {
+      "path": "Assets/Settings/AdaptivePerformance/Settings.meta",
+      "modified": "2026-12-04T05:58:34.163Z"
+    },
+    {
+      "path": "Assets/Settings/Build Profiles.meta",
+      "modified": "2026-03-07T03:58:41.000Z"
+    },
+    {
+      "path": "Assets/Settings/Build Profiles/Web - Desktop - Release 1.asset",
+      "modified": "2026-03-29T16:47:31.000Z"
+    },
+    {
+      "path": "Assets/Settings/Build Profiles/Web - Desktop - Release 1.asset.meta",
+      "modified": "2026-03-07T04:44:17.000Z"
+    },
+    {
+      "path": "Assets/Settings/Build Profiles/Web - Mobile - Release 1.asset",
+      "modified": "2026-03-29T16:47:31.000Z"
+    },
+    {
+      "path": "Assets/Settings/Build Profiles/Web - Mobile - Release 1.asset.meta",
+      "modified": "2026-03-07T04:44:17.000Z"
+    },
+    {
+      "path": "Assets/Settings/Build Profiles/Windows.asset",
+      "modified": "2026-03-07T06:07:23.000Z"
+    },
+    {
+      "path": "Assets/Settings/Build Profiles/Windows.asset.meta",
+      "modified": "2026-03-07T06:06:32.000Z"
+    },
+    {
+      "path": "Assets/splash.jpg",
+      "modified": "2026-02-28T01:36:39.000Z"
+    },
+    {
+      "path": "Assets/splash.jpg.meta",
+      "modified": "2026-02-28T01:37:20.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets.meta",
+      "modified": "2024-09-10T14:29:02.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment.meta",
+      "modified": "2024-09-10T14:29:13.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art.meta",
+      "modified": "2024-09-10T14:29:20.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Materials.meta",
+      "modified": "2024-09-10T14:29:07.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Materials/Blue_Mat.mat",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Materials/Blue_Mat.mat.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Materials/GreyBlue_Mat.mat",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Materials/GreyBlue_Mat.mat.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Materials/GridBlue_01_Mat.mat",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Materials/GridBlue_01_Mat.mat.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Materials/GridOrange_01_Mat.mat",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Materials/GridOrange_01_Mat.mat.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Materials/GridWhite_01_Mat.mat",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Materials/GridWhite_01_Mat.mat.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models.meta",
+      "modified": "2024-09-10T14:29:17.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Box_350x250x200_Mesh.fbx",
+      "modified": "2024-09-10T14:29:22.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Box_350x250x200_Mesh.fbx.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Box_350x250x300_Mesh.fbx",
+      "modified": "2024-09-10T14:29:24.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Box_350x250x300_Mesh.fbx.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Ground_Mesh.fbx",
+      "modified": "2024-09-10T14:29:17.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Ground_Mesh.fbx.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Ramp_100x100x200_Mesh.fbx",
+      "modified": "2024-09-10T14:29:20.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Ramp_100x100x200_Mesh.fbx.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Ramp_Mesh.fbx",
+      "modified": "2024-09-10T14:29:02.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Ramp_Mesh.fbx.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Stairs_200x100x200_Mesh.fbx",
+      "modified": "2024-09-10T14:29:30.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Stairs_200x100x200_Mesh.fbx.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Stairs_650_400_300_Mesh.fbx",
+      "modified": "2024-09-10T14:29:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Stairs_650_400_300_Mesh.fbx.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Structure_Mesh.fbx",
+      "modified": "2024-09-10T14:29:23.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Structure_Mesh.fbx.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Tunnel_Mesh.fbx",
+      "modified": "2024-09-10T14:29:30.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Tunnel_Mesh.fbx.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Wall_Mesh.fbx",
+      "modified": "2024-09-10T14:29:30.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Models/Wall_Mesh.fbx.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Skybox.meta",
+      "modified": "2024-09-10T14:29:17.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Skybox/SkyboxLite.mat",
+      "modified": "2024-09-10T14:29:29.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Skybox/SkyboxLite.mat.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Skybox/SkyboxLiteWarm.mat",
+      "modified": "2024-09-10T14:29:18.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Skybox/SkyboxLiteWarm.mat.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Textures.meta",
+      "modified": "2024-09-10T14:29:28.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Textures/Grid_01_BaseMap.png",
+      "modified": "2024-09-10T14:29:24.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Textures/Grid_01_BaseMap.png.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Textures/Grid_01_Emissive.png",
+      "modified": "2024-09-10T14:29:24.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Textures/Grid_01_Emissive.png.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Textures/Grid_01_Normal.png",
+      "modified": "2024-09-10T14:29:21.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Textures/Grid_01_Normal.png.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Textures/Grid_02_BaseMap.png",
+      "modified": "2024-09-10T14:29:25.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Art/Textures/Grid_02_BaseMap.png.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs.meta",
+      "modified": "2024-09-10T14:29:15.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Box_100x100x100_Prefab.prefab",
+      "modified": "2024-09-10T14:29:27.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Box_100x100x100_Prefab.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Box_350x250x200_Prefab.prefab",
+      "modified": "2024-09-10T14:29:11.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Box_350x250x200_Prefab.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Box_350x250x300_Prefab.prefab",
+      "modified": "2024-09-10T14:29:07.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Box_350x250x300_Prefab.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Environment_Prefab.prefab",
+      "modified": "2024-09-10T14:28:59.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Environment_Prefab.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Ramp_Prefab.prefab",
+      "modified": "2024-09-10T14:29:13.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Ramp_Prefab.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Stairs_200x100x200_Prefab.prefab",
+      "modified": "2024-09-10T14:29:04.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Stairs_200x100x200_Prefab.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Stairs_650_400_300_Prefab.prefab",
+      "modified": "2024-09-10T14:29:05.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Stairs_650_400_300_Prefab.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Structure_Prefab.prefab",
+      "modified": "2024-09-10T14:29:10.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Structure_Prefab.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Tunnel_Prefab.prefab",
+      "modified": "2024-09-10T14:29:27.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Tunnel_Prefab.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Wall_Prefab.prefab",
+      "modified": "2024-09-10T14:29:16.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Environment/Prefabs/Wall_Prefab.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController.meta",
+      "modified": "2024-09-10T14:29:00.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Prefabs.meta",
+      "modified": "2024-09-10T14:29:01.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Prefabs/MainCamera.prefab",
+      "modified": "2024-09-10T14:29:01.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Prefabs/MainCamera.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Prefabs/NestedParent_Unpack.prefab",
+      "modified": "2024-09-10T14:28:59.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Prefabs/NestedParent_Unpack.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Prefabs/PlayerCapsule.prefab",
+      "modified": "2026-02-25T00:16:48.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Prefabs/PlayerCapsule.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Prefabs/PlayerFollowCamera.prefab",
+      "modified": "2024-09-10T14:29:15.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Prefabs/PlayerFollowCamera.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes.meta",
+      "modified": "2024-09-10T14:29:07.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/Playground.meta",
+      "modified": "2024-09-10T14:29:28.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/Playground.unity",
+      "modified": "2024-09-10T14:29:09.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/Playground.unity.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/Playground/LightingData.asset",
+      "modified": "2024-09-10T14:29:00.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/Playground/LightingData.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/Playground/ReflectionProbe-0.exr",
+      "modified": "2024-09-10T14:29:17.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/Playground/ReflectionProbe-0.exr.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/Playground/ReflectionProbe-1.exr",
+      "modified": "2024-09-10T14:29:06.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/Playground/ReflectionProbe-1.exr.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/Playground/ReflectionProbe-2.exr",
+      "modified": "2024-09-10T14:29:21.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/Playground/ReflectionProbe-2.exr.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/PlaygroundSettings.lighting",
+      "modified": "2024-09-10T14:28:59.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scenes/PlaygroundSettings.lighting.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scripts.meta",
+      "modified": "2024-09-10T14:29:25.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scripts/BasicRigidBodyPush.cs",
+      "modified": "2024-09-10T14:29:14.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scripts/BasicRigidBodyPush.cs.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scripts/FirstPersonController.cs",
+      "modified": "2024-09-10T14:29:06.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/FirstPersonController/Scripts/FirstPersonController.cs.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/InputSystem.meta",
+      "modified": "2024-09-10T14:29:04.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/InputSystem/StarterAssets.inputactions",
+      "modified": "2024-09-10T14:29:03.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/InputSystem/StarterAssets.inputactions.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/InputSystem/StarterAssets.inputsettings.asset",
+      "modified": "2024-09-10T14:29:16.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/InputSystem/StarterAssets.inputsettings.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/InputSystem/StarterAssetsInputs.cs",
+      "modified": "2024-09-10T14:29:26.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/InputSystem/StarterAssetsInputs.cs.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/license.txt",
+      "modified": "2024-09-10T14:29:20.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/license.txt.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile.meta",
+      "modified": "2024-09-10T14:29:00.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs.meta",
+      "modified": "2024-09-10T14:29:05.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/CanvasInputs.meta",
+      "modified": "2024-09-10T14:29:08.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/CanvasInputs/UI_Canvas_StarterAssetsInputs_Joysticks.prefab",
+      "modified": "2024-09-10T14:29:01.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/CanvasInputs/UI_Canvas_StarterAssetsInputs_Joysticks.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/CanvasInputs/UI_Canvas_StarterAssetsInputs_TouchZones.prefab",
+      "modified": "2024-09-10T14:29:10.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/CanvasInputs/UI_Canvas_StarterAssetsInputs_TouchZones.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/EventSystem.meta",
+      "modified": "2024-09-10T14:29:23.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/EventSystem/UI_EventSystem.prefab",
+      "modified": "2024-09-10T14:29:28.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/EventSystem/UI_EventSystem.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/VirtualInputs.meta",
+      "modified": "2024-09-10T14:29:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/VirtualInputs/UI_Virtual_Button.prefab",
+      "modified": "2024-09-10T14:29:16.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/VirtualInputs/UI_Virtual_Button.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/VirtualInputs/UI_Virtual_Joystick.prefab",
+      "modified": "2024-09-10T14:29:09.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/VirtualInputs/UI_Virtual_Joystick.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/VirtualInputs/UI_Virtual_TouchZone.prefab",
+      "modified": "2024-09-10T14:29:23.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Prefabs/VirtualInputs/UI_Virtual_TouchZone.prefab.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts.meta",
+      "modified": "2024-09-10T14:29:11.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/CanvasInputs.meta",
+      "modified": "2024-09-10T14:28:59.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/CanvasInputs/UICanvasControllerInput.cs",
+      "modified": "2024-09-10T14:29:05.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/CanvasInputs/UICanvasControllerInput.cs.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/Utilities.meta",
+      "modified": "2024-09-10T14:29:17.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/Utilities/MobileDisableAutoSwitchControls.cs",
+      "modified": "2024-09-10T14:29:14.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/Utilities/MobileDisableAutoSwitchControls.cs.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/VirtualInputs.meta",
+      "modified": "2024-09-10T14:29:20.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/VirtualInputs/UIVirtualButton.cs",
+      "modified": "2024-09-10T14:29:03.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/VirtualInputs/UIVirtualButton.cs.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/VirtualInputs/UIVirtualJoystick.cs",
+      "modified": "2024-09-10T14:29:29.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/VirtualInputs/UIVirtualJoystick.cs.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/VirtualInputs/UIVirtualTouchZone.cs",
+      "modified": "2024-09-10T14:29:07.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/Scripts/VirtualInputs/UIVirtualTouchZone.cs.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI.meta",
+      "modified": "2024-09-10T14:29:27.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI/UI_Circle_Bevel_Base.png",
+      "modified": "2024-09-10T14:29:19.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI/UI_Circle_Bevel_Base.png.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI/UI_Circle_Faded.png",
+      "modified": "2024-09-10T14:29:14.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI/UI_Circle_Faded.png.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI/UI_Icon_Jump.png",
+      "modified": "2024-09-10T14:29:10.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI/UI_Icon_Jump.png.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI/UI_Icon_Look.png",
+      "modified": "2024-09-10T14:29:18.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI/UI_Icon_Look.png.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI/UI_Icon_Move.png",
+      "modified": "2024-09-10T14:29:31.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI/UI_Icon_Move.png.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI/UI_Icon_Sprint.png",
+      "modified": "2024-09-10T14:29:19.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Mobile/UI/UI_Icon_Sprint.png.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Readme.asset",
+      "modified": "2024-09-10T14:29:02.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Readme.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings.meta",
+      "modified": "2024-09-10T14:29:25.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/High_PipelineAsset_ForwardRenderer.asset",
+      "modified": "2024-09-10T14:29:02.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/High_PipelineAsset_ForwardRenderer.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/High_PipelineAsset.asset",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/High_PipelineAsset.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Low_PipelineAsset_ForwardRenderer.asset",
+      "modified": "2024-09-10T14:29:04.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Low_PipelineAsset_ForwardRenderer.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Low_PipelineAsset.asset",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Low_PipelineAsset.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Medium_PipelineAsset_ForwardRenderer.asset",
+      "modified": "2024-09-10T14:29:13.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Medium_PipelineAsset_ForwardRenderer.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Medium_PipelineAsset.asset",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Medium_PipelineAsset.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Ultra_PipelineAsset_ForwardRenderer.asset",
+      "modified": "2024-09-10T14:29:05.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Ultra_PipelineAsset_ForwardRenderer.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Ultra_PipelineAsset.asset",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Ultra_PipelineAsset.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Very High_PipelineAsset_ForwardRenderer.asset",
+      "modified": "2024-09-10T14:29:04.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Very High_PipelineAsset_ForwardRenderer.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Very High_PipelineAsset.asset",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Very High_PipelineAsset.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Very Low_PipelineAsset_ForwardRenderer.asset",
+      "modified": "2024-09-10T14:29:08.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Very Low_PipelineAsset_ForwardRenderer.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Very Low_PipelineAsset.asset",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/Settings/Very Low_PipelineAsset.asset.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/StarterAssets_Documentation_v1.1.pdf",
+      "modified": "2024-09-10T14:29:00.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/StarterAssets_Documentation_v1.1.pdf.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/TutorialInfo.meta",
+      "modified": "2024-09-10T14:29:19.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/TutorialInfo/Icons.meta",
+      "modified": "2024-09-10T14:29:20.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/TutorialInfo/Icons/ReadMeImg.PNG",
+      "modified": "2024-09-10T14:29:03.000Z"
+    },
+    {
+      "path": "Assets/StarterAssets/TutorialInfo/Icons/ReadMeImg.PNG.meta",
+      "modified": "2026-02-25T00:16:12.000Z"
+    },
+    {
+      "path": "Assets/stonesquarepavement3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T06:16:48.000Z"
+    },
+    {
+      "path": "Assets/stonesquarepavement3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-25T07:49:16.000Z"
+    },
+    {
+      "path": "Assets/tangdynastydesk3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T07:06:42.000Z"
+    },
+    {
+      "path": "Assets/tangdynastydesk3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-25T09:18:29.000Z"
+    },
+    {
+      "path": "Assets/tangdynastydesk3dmodel_normal.JPEG",
+      "modified": "2026-02-25T07:06:42.000Z"
+    },
+    {
+      "path": "Assets/tangdynastydesk3dmodel_normal.JPEG.meta",
+      "modified": "2026-02-25T09:18:29.000Z"
+    },
+    {
+      "path": "Assets/tangdynastydesk3dmodel_roughness.JPEG",
+      "modified": "2026-02-25T07:06:42.000Z"
+    },
+    {
+      "path": "Assets/tangdynastydesk3dmodel_roughness.JPEG.meta",
+      "modified": "2026-02-25T09:18:29.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Fonts.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Fonts/LiberationSans.ttf",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset",
+      "modified": "2025-01-28T18:53:46.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Sprite Assets.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Style Sheets.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/TMP Settings.asset",
+      "modified": "2026-03-30T06:04:37.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Resources/TMP Settings.asset.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader",
+      "modified": "2023-08-04T12:02:31.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader",
+      "modified": "2023-08-04T12:02:31.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader",
+      "modified": "2023-08-04T12:02:31.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader",
+      "modified": "2023-08-04T12:02:31.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader",
+      "modified": "2023-08-04T12:02:31.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph",
+      "modified": "2023-08-04T12:08:03.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph",
+      "modified": "2023-08-04T12:08:03.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader",
+      "modified": "2023-08-04T12:02:31.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader",
+      "modified": "2023-08-04T12:02:31.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader",
+      "modified": "2023-08-04T12:02:31.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader",
+      "modified": "2023-08-04T12:02:31.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph",
+      "modified": "2023-08-04T12:08:19.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph",
+      "modified": "2023-08-04T12:08:19.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF.shader",
+      "modified": "2023-08-04T12:02:31.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Sprite.shader",
+      "modified": "2023-08-04T12:02:31.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMP_Sprite.shader.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro.cginc",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Shaders/TMPro.cginc.meta",
+      "modified": "2023-07-22T15:38:10.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Sprites.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Sprites/EmojiOne.json",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Sprites/EmojiOne.json.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Sprites/EmojiOne.png",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/TextMesh Pro/Sprites/EmojiOne.png.meta",
+      "modified": "2023-07-22T15:38:13.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_06605918-a327-4101-be0e-b248c8135f0e.fbx",
+      "modified": "2026-02-26T08:53:34.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_06605918-a327-4101-be0e-b248c8135f0e.fbx.meta",
+      "modified": "2026-03-06T22:51:12.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_2d7cb0eb-8f91-4777-9b30-9fae0c8bb083.fbx",
+      "modified": "2026-02-25T07:07:02.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_2d7cb0eb-8f91-4777-9b30-9fae0c8bb083.fbx.meta",
+      "modified": "2026-02-26T05:26:50.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_3ebea1ce-beee-4334-847a-2b21c9c789e1.fbx",
+      "modified": "2026-02-26T03:07:12.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_3ebea1ce-beee-4334-847a-2b21c9c789e1.fbx.meta",
+      "modified": "2026-02-26T03:17:17.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_48c19308-34ef-46ef-9277-280288997e83 1.fbx",
+      "modified": "2026-02-25T07:10:52.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_48c19308-34ef-46ef-9277-280288997e83 1.fbx.meta",
+      "modified": "2026-02-26T05:32:22.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_48c19308-34ef-46ef-9277-280288997e83.fbx",
+      "modified": "2026-02-25T07:10:52.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_48c19308-34ef-46ef-9277-280288997e83.fbx.meta",
+      "modified": "2026-02-26T02:52:39.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_529fd02c-bead-45d3-aa7e-c6d3d8341826 1.fbx",
+      "modified": "2026-02-25T05:20:34.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_529fd02c-bead-45d3-aa7e-c6d3d8341826 1.fbx.meta",
+      "modified": "2026-02-26T02:32:49.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_529fd02c-bead-45d3-aa7e-c6d3d8341826.fbx",
+      "modified": "2026-02-25T05:20:34.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_529fd02c-bead-45d3-aa7e-c6d3d8341826.fbx.meta",
+      "modified": "2026-02-25T05:56:09.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_70328064-4163-4b18-b1f4-8133142dd2b1.fbx",
+      "modified": "2026-02-25T06:34:24.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_70328064-4163-4b18-b1f4-8133142dd2b1.fbx.meta",
+      "modified": "2026-02-26T02:53:54.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_79c4f5b3-bf85-4327-9de3-fe54bd5cdf77.fbx",
+      "modified": "2026-02-25T07:06:34.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_79c4f5b3-bf85-4327-9de3-fe54bd5cdf77.fbx.meta",
+      "modified": "2026-02-26T02:33:23.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_8301e6db-c71e-49e6-a821-a50c0864cbfb.fbx",
+      "modified": "2026-02-25T07:06:42.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_8301e6db-c71e-49e6-a821-a50c0864cbfb.fbx.meta",
+      "modified": "2026-02-25T09:17:49.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_84142c71-877e-4f5b-bea4-c98b6e6546f6.fbx",
+      "modified": "2026-02-25T06:06:30.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_84142c71-877e-4f5b-bea4-c98b6e6546f6.fbx.meta",
+      "modified": "2026-02-25T07:44:14.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_8f57e46c-caa9-4e6d-a79f-ad83e7678eee 1.fbx",
+      "modified": "2026-02-25T06:35:14.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_8f57e46c-caa9-4e6d-a79f-ad83e7678eee 1.fbx.meta",
+      "modified": "2026-02-26T03:59:45.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_916af311-700b-4b0f-a6aa-9ee83512663b.fbx",
+      "modified": "2026-02-25T06:28:32.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_916af311-700b-4b0f-a6aa-9ee83512663b.fbx.meta",
+      "modified": "2026-02-25T09:25:07.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_96b1fc73-d4d5-4d7f-9585-071da359de77.fbx",
+      "modified": "2026-02-25T07:06:08.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_96b1fc73-d4d5-4d7f-9585-071da359de77.fbx.meta",
+      "modified": "2026-02-25T09:02:32.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_97a9ce8d-8106-4f28-af7f-92b70e071a5a 1.fbx",
+      "modified": "2026-02-25T05:09:00.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_97a9ce8d-8106-4f28-af7f-92b70e071a5a 1.fbx.meta",
+      "modified": "2026-02-26T06:11:54.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_98a18307-657e-452c-ac45-fb0128e6ed34.fbx",
+      "modified": "2026-02-25T06:34:48.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_98a18307-657e-452c-ac45-fb0128e6ed34.fbx.meta",
+      "modified": "2026-02-26T02:36:14.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_ba922992-f8ad-4100-8c76-d16e8ddd0ebd.fbx",
+      "modified": "2026-02-25T06:16:48.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_ba922992-f8ad-4100-8c76-d16e8ddd0ebd.fbx.meta",
+      "modified": "2026-02-25T07:49:05.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_be4d72c9-1c9d-495b-ac82-004f7fa105d4.fbx",
+      "modified": "2026-02-25T06:35:42.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_be4d72c9-1c9d-495b-ac82-004f7fa105d4.fbx.meta",
+      "modified": "2026-02-26T03:57:44.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_d2f32712-6c95-4c51-a430-614a49c18974.fbx",
+      "modified": "2026-02-25T09:17:12.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_d2f32712-6c95-4c51-a430-614a49c18974.fbx.meta",
+      "modified": "2026-02-25T23:42:29.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_d77fc990-fd13-4374-a61c-09341c8041ca.fbx",
+      "modified": "2026-02-25T06:36:02.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_d77fc990-fd13-4374-a61c-09341c8041ca.fbx.meta",
+      "modified": "2026-02-26T05:35:21.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_daf35121-562c-4d00-96ce-771a5c8cc7cb.fbx",
+      "modified": "2026-02-25T06:28:48.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_daf35121-562c-4d00-96ce-771a5c8cc7cb.fbx.meta",
+      "modified": "2026-02-25T14:22:31.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_f4849ce7-0edb-4d1c-9c3f-b14ae2f5a1dd.fbx",
+      "modified": "2026-02-25T06:15:36.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_f4849ce7-0edb-4d1c-9c3f-b14ae2f5a1dd.fbx.meta",
+      "modified": "2026-02-25T09:20:58.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_f489186a-f035-493c-9e7d-5451e85e0fd1.fbx",
+      "modified": "2026-02-25T06:35:00.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_f489186a-f035-493c-9e7d-5451e85e0fd1.fbx.meta",
+      "modified": "2026-02-26T05:21:41.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_f6d51ca2-0b3a-46f7-a93b-54d423abc6b9.fbx",
+      "modified": "2026-02-25T06:29:00.000Z"
+    },
+    {
+      "path": "Assets/tripo_convert_f6d51ca2-0b3a-46f7-a93b-54d423abc6b9.fbx.meta",
+      "modified": "2026-02-25T09:23:07.000Z"
+    },
+    {
+      "path": "Assets/UIManager.cs",
+      "modified": "2026-04-04T02:08:20.000Z"
+    },
+    {
+      "path": "Assets/UIManager.cs.meta",
+      "modified": "2026-02-26T07:00:34.000Z"
+    },
+    {
+      "path": "Assets/UniversalRenderPipelineGlobalSettings.asset",
+      "modified": "2026-02-25T00:14:35.000Z"
+    },
+    {
+      "path": "Assets/UniversalRenderPipelineGlobalSettings.asset.meta",
+      "modified": "2026-02-25T00:14:35.000Z"
+    },
+    {
+      "path": "Assets/Walking.wav",
+      "modified": "2026-02-27T15:39:36.000Z"
+    },
+    {
+      "path": "Assets/Walking.wav.meta",
+      "modified": "2026-02-27T16:13:57.000Z"
+    },
+    {
+      "path": "Assets/whitejadering3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T06:35:00.000Z"
+    },
+    {
+      "path": "Assets/whitejadering3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-26T05:21:56.000Z"
+    },
+    {
+      "path": "Assets/wovenstrawmat3dmodel_basecolor.JPEG",
+      "modified": "2026-02-25T07:06:34.000Z"
+    },
+    {
+      "path": "Assets/wovenstrawmat3dmodel_basecolor.JPEG.meta",
+      "modified": "2026-02-26T02:33:28.000Z"
+    },
+    {
+      "path": "Assets/YuWeiShuFaXingShuJianTi-1 SDF.asset",
+      "modified": "2026-03-29T07:30:03.000Z"
+    },
+    {
+      "path": "Assets/YuWeiShuFaXingShuJianTi-1 SDF.asset.meta",
+      "modified": "2026-03-29T07:30:03.000Z"
+    },
+    {
+      "path": "Assets/YuWeiShuFaXingShuJianTi-1.ttf",
+      "modified": "2017-03-20T10:29:38.000Z"
+    },
+    {
+      "path": "Assets/YuWeiShuFaXingShuJianTi-1.ttf.meta",
+      "modified": "2026-03-29T07:27:53.000Z"
+    },
+    {
+      "path": "Assets/圆形月门3d模型_basecolor.JPEG",
+      "modified": "2026-02-25T07:06:08.000Z"
+    },
+    {
+      "path": "Assets/圆形月门3d模型_basecolor.JPEG.meta",
+      "modified": "2026-02-25T09:03:01.000Z"
+    },
+    {
+      "path": "Assets/圆形月门3d模型_metallic.JPEG",
+      "modified": "2026-02-25T07:06:08.000Z"
+    },
+    {
+      "path": "Assets/圆形月门3d模型_metallic.JPEG.meta",
+      "modified": "2026-02-25T09:11:25.000Z"
+    },
+    {
+      "path": "Assets/圆形月门3d模型_normal.JPEG",
+      "modified": "2026-02-25T07:06:08.000Z"
+    },
+    {
+      "path": "Assets/圆形月门3d模型_normal.JPEG.meta",
+      "modified": "2026-02-25T09:11:25.000Z"
+    },
+    {
+      "path": "Assets/圆形月门3d模型_roughness.JPEG",
+      "modified": "2026-02-25T07:06:08.000Z"
+    },
+    {
+      "path": "Assets/圆形月门3d模型_roughness.JPEG.meta",
+      "modified": "2026-02-25T09:11:25.000Z"
+    },
+    {
+      "path": "Packages/manifest.json",
+      "modified": "2026-12-04T05:56:47.586Z"
+    },
+    {
+      "path": "Packages/packages-lock.json",
+      "modified": "2026-12-04T05:57:02.245Z"
+    },
+    {
+      "path": "ProjectSettings/AudioManager.asset",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "ProjectSettings/ClusterInputManager.asset",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "ProjectSettings/DynamicsManager.asset",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "ProjectSettings/EditorBuildSettings.asset",
+      "modified": "2026-03-30T06:04:37.000Z"
+    },
+    {
+      "path": "ProjectSettings/EditorSettings.asset",
+      "modified": "2026-02-24T16:44:04.000Z"
+    },
+    {
+      "path": "ProjectSettings/GraphicsSettings.asset",
+      "modified": "2026-02-25T00:20:43.000Z"
+    },
+    {
+      "path": "ProjectSettings/InputManager.asset",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "ProjectSettings/MemorySettings.asset",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "ProjectSettings/MultiplayerManager.asset",
+      "modified": "2026-02-24T16:43:42.000Z"
+    },
+    {
+      "path": "ProjectSettings/NavMeshAreas.asset",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "ProjectSettings/PackageManagerSettings.asset",
+      "modified": "2026-12-04T05:57:57.920Z"
+    },
+    {
+      "path": "ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json",
+      "modified": "2026-02-25T00:14:34.000Z"
+    },
+    {
+      "path": "ProjectSettings/Physics2DSettings.asset",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "ProjectSettings/PhysicsCoreProjectSettings2D.asset",
+      "modified": "2026-12-04T05:56:45.127Z"
+    },
+    {
+      "path": "ProjectSettings/PresetManager.asset",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "ProjectSettings/ProjectAuditorSettings.asset",
+      "modified": "2026-12-04T05:57:50.348Z"
+    },
+    {
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "modified": "2026-04-04T05:30:38.000Z"
+    },
+    {
+      "path": "ProjectSettings/ProjectVersion.txt",
+      "modified": "2026-12-04T05:57:57.459Z"
+    },
+    {
+      "path": "ProjectSettings/QualitySettings.asset",
+      "modified": "2026-03-30T06:04:37.000Z"
+    },
+    {
+      "path": "ProjectSettings/SceneTemplateSettings.json",
+      "modified": "2026-02-25T02:02:32.000Z"
+    },
+    {
+      "path": "ProjectSettings/ShaderGraphSettings.asset",
+      "modified": "2026-03-29T23:29:00.000Z"
+    },
+    {
+      "path": "ProjectSettings/TagManager.asset",
+      "modified": "2026-02-25T00:13:46.000Z"
+    },
+    {
+      "path": "ProjectSettings/TimeManager.asset",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "ProjectSettings/UnityConnectSettings.asset",
+      "modified": "2026-03-29T16:47:31.000Z"
+    },
+    {
+      "path": "ProjectSettings/VersionControlSettings.asset",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "ProjectSettings/VFXManager.asset",
+      "modified": "2025-01-28T17:11:48.000Z"
+    },
+    {
+      "path": "ProjectSettings/XRSettings.asset",
+      "modified": "2025-01-28T17:11:48.000Z"
+    }
+  ]
+}
